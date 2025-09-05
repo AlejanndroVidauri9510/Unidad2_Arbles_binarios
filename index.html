@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arboles</title>    
+    <link rel="icon" href="./aguila.jpg">
+    <link rel="stylesheet" href="./CSS/styles.css">
+</head>
+<body>
+    <main>
+        <h2>Arbol binario</h2>
+        <!--Botones de control-->
+        <Section>
+            <button onclick="agregarNodoA()">Agregar nodo A</button>
+            <button onclick="agregarNodoB()">Agregar nodo B</button>
+            <button onclick="compararArboles()">Comparacion de Arboles</button>
+            <p id="resultado"></p>
+        </Section>
+        <!--Visualizacion-->
+        <section>
+            <h3>Árbol A</h3>
+            <!--
+            En HTML los SVG (Scalable Vector Graphics) se utiliza para crear gráficos
+            vectoriales escalables que se definen con etiquetas similares a XML, y se 
+            insertan directamente en el documento HTML  con la etiqueta <svg> para crear dibujos de formas, 
+            texto e imágenes que no pierden calidad al ser redimensionados.
+            -->
+            <svg id="svgA" width="600" height="300"> </svg>
+
+            <h3>Árbol B</h3>
+            <svg id="svgB" width="600" height="300"> </svg>
+
+        </section>
+    </main>
+    <script src="./JS/arbol.js"></script>
+</body>
+</html>
